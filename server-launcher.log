@@ -1,0 +1,8 @@
+◇ injected env (9) from backend\.env
+[DB] SQLite database ready: C:\Users\Rudra\Desktop\Global infotech\cctv-dealer-inventory\portable\cctv_inventory.db
+[Backend] Companion API listening on http://localhost:5000
+[Backend] Port 5000 is already active; API & uploads also served via Vite at /api and /uploads.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.207.1:[1m5173[22m/[39m  [2mVMware Network Adap…[22m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.22.1:[1m5173[22m/[39m   [2mVMware Network Adap…[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m

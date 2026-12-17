@@ -1,0 +1,42 @@
+{
+  "name": "cctv-dealer-inventory",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "npm --prefix frontend run lint",
+    "test": "npm --prefix backend test",
+    "electron": "npm run build && electron .",
+    "electron:dev": "electron .",
+    "desktop:build": "npm run build && electron-builder --win"
+  },
+  "build": {
+    "appId": "com.globalinfotech.cctvinventory",
+    "productName": "Global Infotech CCTV Inventory",
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*",
+      "backend/src/**/*",
+      "backend/package.json",
+      "backend/node_modules/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}
